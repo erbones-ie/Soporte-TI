@@ -1,0 +1,20 @@
+#Code atoy Story2
+print("Hace caunto tiempo paso la historia?")
+tiempo = input()
+print("Cual es la altura de los guerreros?")
+altura = input()
+print("Cual es el nombre de los magos?")
+magos = input()
+print("Nombre del Guerrero principal?")
+guerrero = input()
+print("Que animal es la mascota?")
+raza = input()
+print("Nombre de la mascota?")
+nombre_masc = input()
+print("Cuantas monedas tuvieron que pagar?")
+oro = input()
+# Historia
+
+print("Hace " + tiempo + " años los guerreros de " + altura + " mts entraron en guerra con los magos " + magos + "!")
+print("Por todos esos " + tiempo + " años, nadie pudo ganar la guerra, asi que el guerrero llamado " + guerrero + " y su fiel mascota " + raza + " llamado " + nombre_masc + ", fueron a hablar con los " + magos + " y negociar un tratado de paz para acabar con la guerra.")
+print("Tuvieron que pagar " + oro + " monedas de oro para que los guerreros y los magos por fin estuvieran en paz.")
